@@ -1,0 +1,25 @@
+You are an expert full-stack developer. Build a complete, ready-to-run full-stack web application called TaskMaster – a simple personal task management app where users can create, view, update, and delete their daily tasks.
+Each task must have these fields: title, description, due date, priority (low/medium/high), and status (pending/completed).
+The application must have exactly 6 different pages:
+Home Page 
+Task Page
+Add Task Page 
+Task Details Page
+Reports Page 
+Settings Page 
+
+Use clean UI
+Mobile responsive design
+Use JSON file as database
+Backend must handle API requests
+Technical requirements 
+
+Frontend: HTML, CSS, and vanilla JavaScript only. Use Tailwind CSS via CDN for styling so the design looks modern and clean.
+Backend: Node.js + Express.js
+Database: Use a single JSON file (data/tasks.json) to store all tasks. Use Node’s built-in fs module to read and write data.
+The backend must serve the frontend static files and provide a full REST API with these endpoints:
+GET /api/tasks → return all tasks
+POST /api/tasks → add a new task
+
+Frontend must use the Fetch API to communicate with the backend for all dynamic data handling (GET and POST requests). No hard-coded data – everything must load from and save to the JSON file through the API.
+Make the entire app look professional with clean UI and mobile responsive design. All pages must be connected through a navigation bar. The app must work perfectly when the user runs it locally.
